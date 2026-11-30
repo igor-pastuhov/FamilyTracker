@@ -1,0 +1,9 @@
+.idea/
+.venv/
+.gradle/
+build/
+local.properties
+__pycache__/
+downloads/
+cookies.txt
+.env
